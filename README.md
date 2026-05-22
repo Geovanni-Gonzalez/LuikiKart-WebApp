@@ -1,71 +1,81 @@
-# Luiki Kart - Proyecto Programado #4
+﻿# LuikiKart WebApp
 
-## Introducción
+## Descripción
+Juego web multijugador de carreras en tiempo real con cliente React/TypeScript y servidor Node/Express con Socket.IO.
 
-Luiki Kart es un juego de carreras multijugador en tiempo real desarrollado como una aplicación web moderna. Utiliza una arquitectura cliente-servidor para permitir que múltiples jugadores compitan simultáneamente en pistas personalizadas.
+## Objetivo
+Practicar arquitectura cliente-servidor, sincronización en tiempo real y gestión de salas.
 
-## Tecnologías Usadas
+## Tecnologías utilizadas
+- TypeScript
+- React
+- Vite
+- Node.js
+- Express
+- Socket.IO
+- TailwindCSS
 
-- **Backend (Servidor)**: Node.js, Express, Socket.io, TypeScript.
-- **Frontend (Cliente)**: React, Vite, TailwindCSS, TypeScript.
-- **Comunicación**: WebSockets (Socket.io) para baja latencia.
+## Funcionalidades principales
+- Lobby y salas
+- WebSockets
+- Modelos de jugador/mapa/lobby/juego
+- Pista JSON
+- Componentes React
 
-## Estructura del Proyecto
+## Mi rol
+Desarrollé servidor, modelos, comunicación Socket.IO y componentes principales.
 
-- `server/`: Contiene la lógica del juego, gestión de salas y API.
-  - `src/models/`: Clases del dominio (Game, Player, Map, Lobby).
-  - `maps/`: Archivos de definición de pistas (JSON).
-- `client/`: Contiene la interfaz de usuario.
-  - `src/components/`: Componentes React (Lobby, GameRoom, Grid).
+## Aprendizajes clave
+- Eventos WebSocket
+- Estado compartido
+- Modelado multijugador
+- TypeScript full stack
 
-## Manual de Usuario
+## Instalación y ejecución
+Servidor:
+```bash
+cd LuikiKart-WebApp/server
+npm install
+npm run start
+```
+Cliente:
+```bash
+cd LuikiKart-WebApp/client
+npm install
+npm run dev
+```
 
-### Requisitos Previos
+## Estructura del proyecto
+- server/src/: modelos
+- server/maps/: pistas
+- client/src/: React
+- package.json por lado
 
-- Node.js (v18 o superior)
-- Navegador Web Moderno (Chrome, Firefox, Edge)
+## Capturas o demo
+![Captura principal](screenshots/principalImage.png)
 
-### Instrucciones de Ejecución
+## Estado del proyecto
+Proyecto académico funcional/en desarrollo.
 
-1. **Iniciar el Servidor**:
+## Valor técnico demostrado
+Demuestra sistemas interactivos en tiempo real con frontend/backend separados.
 
-   ```bash
-   cd server
-   npm install
-   npm run start
-   ```
+## Mejoras futuras
+- Agregar pruebas de sockets
+- Documentar protocolo
+- Incluir despliegue
 
-   El servidor iniciará en el puerto 3001.
+## Autor
+Geovanni González  
+Estudiante de Ingeniería en Computación  
+GitHub: [Geovanni-Gonzalez](https://github.com/Geovanni-Gonzalez)
 
-2. **Iniciar el Cliente**:
 
-   ```bash
-   cd client
-   npm install
-   npm run dev
-   ```
 
-   Acceda a `http://localhost:5173` en su navegador.
 
-### Cómo Jugar
 
-1. **Ingreso**: Ingrese un "Nickname" (apodo) en la pantalla de inicio y presione "START ENGINE".
-2. **Lobby**:
-   - Para crear una partida: Haga clic en "Create New Game", seleccione la pista y vueltas, y pulse "Create".
-   - Para unirse: Busque una partida con estado "WAITING" en la lista y haga clic en "Join Race".
-3. **Sala de Espera**:
-   - Una vez en la sala, espere a otros jugadores.
-   - Presione la tecla **'U'** para marcarse como "LISTO" (READY).
-   - Cuando todos los jugadores estén listos, iniciará un conteo regresivo.
-4. **Carrera**:
-   - Use las **Flechas del Teclado** para mover su vehículo.
-   - Complete las vueltas indicadas antes que sus oponentes.
-   - ¡Evite las paredes!
 
-## Análisis de Resultados
 
-Se logró implementar exitosamente la arquitectura de juego en tiempo real, sincronizando el estado de múltiples clientes a través de WebSockets. La separación de responsabilidades entre Cliente y Servidor permite un código ordenado y mantenible.
 
-## Notas Adicionales
 
-- Para probar el modo multijugador localmente, abra `http://localhost:5173` en múltiples pestañas o ventanas del navegador incógnito.
+
