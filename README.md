@@ -1,5 +1,7 @@
 ﻿# LuikiKart WebApp
 
+[![CI](https://github.com/Geovanni-Gonzalez/LuikiKart-WebApp/actions/workflows/ci.yml/badge.svg)](https://github.com/Geovanni-Gonzalez/LuikiKart-WebApp/actions/workflows/ci.yml)
+
 ## Descripción
 Juego web multijugador de carreras en tiempo real con cliente React/TypeScript y servidor Node/Express con Socket.IO.
 
