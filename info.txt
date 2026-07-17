@@ -1,7 +1,7 @@
 a. Curso: IC-4700 Lenguajes de Programación
 b. Semestre y Año: I Semestre 2025
-c. Estudiantes: [Nombre Estudiante 1], [Nombre Estudiante 2]
-d. Carnets: [Carnet 1], [Carnet 2]
+c. Estudiante: Geovanni González Aguilar
+d. Carnet: 2022163324
 e. Proyecto Programado: #4 (Luiki Kart)
-f. Fecha de entrega: [Fecha Actual]
+f. Fecha de entrega: I Semestre 2025
 g. Estatus de la entrega: Excelente
